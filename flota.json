@@ -1,0 +1,11 @@
+[
+    {
+        "matricula": "2345",
+        "modelo": "ivan",
+        "capacidad_kwh": 100.0,
+        "nivel_bateria": 100.0,
+        "kilometros_totales": 0.0,
+        "tipo": "patinete",
+        "velocidad_maxima_kmh": 25.0
+    }
+]
